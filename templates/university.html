@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<main class="page-wrap">
+  <section class="hero-center">
+    <p class="eyebrow">University</p>
+    <h1 class="hero-role" id="uni-name"></h1>
+    <div class="btn-row">
+      <a class="btn btn-gold" href="/university/status">Status</a>
+    </div>
+  </section>
+  <section class="stats-grid">
+    <article class="stat-panel"><div class="stat-label">Open</div><div class="stat-value" id="stat-open">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Ideas</div><div class="stat-value" id="stat-ideas">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Funded</div><div class="stat-value" id="stat-funded">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Rejected</div><div class="stat-value" id="stat-rejected">0</div></article>
+  </section>
+  <div class="grid-2">
+    <section class="panel">
+      <h2>Status</h2>
+      <ul class="analysis-list" id="status-list"></ul>
+    </section>
+    <section class="panel">
+      <h2>Problems</h2>
+      <div id="open-issues"></div>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>History</h2>
+    <div id="history"></div>
+  </section>
+</main>
+<div class="mobile-cta md:hidden">
+  <a class="btn btn-gold btn-full" href="/university/status">Status</a>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/university.js"></script>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<main class="page-wrap">
+  <section class="hero-center">
+    <p class="eyebrow">Citizen</p>
+    <h1>Tracker</h1>
+    <div class="btn-row">
+      <a class="btn btn-gold" href="/citizen">Citizen</a>
+    </div>
+  </section>
+  <div id="tracker-list" style="margin-top:18px"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/tracker.js"></script>
+{% endblock %}

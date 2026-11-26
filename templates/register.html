@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<div class="auth-shell" style="padding-bottom:0">
+  <section class="auth-card-wrap">
+    <form class="auth-card" id="register-form" autocomplete="off">
+      <div class="autofill-trap" aria-hidden="true">
+        <input type="text" name="username" tabindex="-1" autocomplete="username">
+        <input type="password" name="password" tabindex="-1" autocomplete="new-password">
+      </div>
+      <h2 class="brand">Nagrik<span>Sahyog</span></h2>
+      <h1 class="font-display">Create account</h1>
+      <label for="username">Username</label>
+      <input class="field" id="username" name="ns_reg_user" type="text" value="" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off" readonly required>
+      <label for="password">Password</label>
+      <input class="field" id="password" name="ns_reg_pass" type="password" value="" autocomplete="new-password" readonly required>
+      <label for="contact">Email / phone</label>
+      <input class="field" id="contact" name="ns_reg_contact" type="text" value="" autocomplete="off" spellcheck="false" readonly required>
+      <label for="role">Role</label>
+      <select class="field" id="role" name="role" required>
+        <option value="" selected disabled hidden></option>
+        <option value="citizen">Normal Citizen</option>
+        <option value="university">University</option>
+        <option value="funder">Funder / CSR</option>
+        <option value="government">Government</option>
+      </select>
+      <div id="org-wrap" class="hidden">
+        <label for="organization" id="org-label">Organisation</label>
+        <input class="field" id="organization" name="organization" type="text" value="" autocomplete="off" spellcheck="false">
+      </div>
+      <div id="district-wrap" class="hidden">
+        <label for="district">District</label>
+        <select class="field" id="district" name="district">
+          <option value="" selected></option>
+        </select>
+      </div>
+      <p class="form-error" id="register-error"></p>
+      <button class="btn btn-saffron btn-full" type="submit">Submit</button>
+      <p class="tiny"><a href="/login">Sign in</a></p>
+    </form>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/register.js"></script>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<div class="auth-shell" style="padding-bottom:0">
+  <section class="auth-card-wrap">
+    <form class="auth-card" id="login-form" autocomplete="off" novalidate>
+      <div class="autofill-trap" aria-hidden="true">
+        <input type="text" name="username" tabindex="-1" autocomplete="username">
+        <input type="password" name="password" tabindex="-1" autocomplete="current-password">
+      </div>
+      <h2 class="brand">Nagrik<span>Sahyog</span></h2>
+      <h1 class="font-display">Sign in</h1>
+      <label for="ns-user">Username</label>
+      <input class="field" id="ns-user" name="ns_user" type="text" value="" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off" readonly required>
+      <label for="ns-pass">Password</label>
+      <input class="field" id="ns-pass" name="ns_pass" type="password" value="" autocomplete="new-password" readonly required>
+      <p class="form-error" id="login-error"></p>
+      <button class="btn btn-saffron btn-full" type="submit">Sign in</button>
+      <p class="tiny"><a href="/register">Register</a></p>
+    </form>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/login.js"></script>
+{% endblock %}

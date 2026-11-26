@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" role="img" aria-label="NagrikSahyog">
+  <circle cx="80" cy="80" r="72" fill="#F4E4D4"/>
+  <path d="M12 108c26 8 48-6 70-34 10 22 36 48 86 54-36 32-102 28-156-20z" fill="#FF5A3D"/>
+  <path d="M20 92c16 10 26 28 28 46-24-8-42-22-50-40 8-4 14-6 22-6z" fill="#E8C9B2"/>
+  <rect x="52" y="64" width="56" height="38" fill="#1F2A37"/>
+  <rect x="48" y="60" width="64" height="8" fill="#1F2A37"/>
+  <path d="M56 46h48s10 6 14 16H44s4-10 12-16z" fill="#1F2A37"/>
+  <ellipse cx="80" cy="40" rx="22" ry="10" fill="#1F2A37"/>
+  <rect x="94" y="18" width="4" height="22" fill="#1F2A37"/>
+  <path d="M98 16h22l-6 8 6 8H98z" fill="#FF5A3D"/>
+  <rect x="60" y="72" width="9" height="16" fill="#F7F4F1"/>
+  <rect x="76" y="72" width="9" height="16" fill="#F7F4F1"/>
+  <rect x="92" y="72" width="9" height="16" fill="#F7F4F1"/>
+  <rect x="72" y="90" width="16" height="12" fill="#F7F4F1"/>
+  <text x="172" y="108" font-family="Segoe UI, Manrope, Arial, sans-serif" font-size="78" font-weight="700" fill="#3A4654">Nagrik</text>
+  <text x="412" y="108" font-family="Segoe UI, Manrope, Arial, sans-serif" font-size="78" font-weight="800" fill="#FF5A3D">Sahyog</text>
+</svg>

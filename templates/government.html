@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<main class="page-wrap">
+  <section class="hero-center">
+    <h1 class="hero-role">Government</h1>
+    <p class="hero-sub" id="district-title"></p>
+  </section>
+  <section class="stats-grid">
+    <article class="stat-panel"><div class="stat-label">Reports</div><div class="stat-value" id="stat-total">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Open</div><div class="stat-value" id="stat-open">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Funded</div><div class="stat-value" id="stat-funded">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Funds</div><div class="stat-value" id="stat-amount">0</div></article>
+  </section>
+  <div class="grid-2">
+    <div class="chart-box"><canvas id="gov-chart"></canvas></div>
+    <div class="panel"><h2>Map</h2><div id="gov-map" class="map-box"></div></div>
+  </div>
+  <section class="panel">
+    <h2>Activity</h2>
+    <div id="activity"></div>
+  </section>
+  <section class="panel">
+    <h2>Reports</h2>
+    <div id="feed"></div>
+  </section>
+</main>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/government.js"></script>
+{% endblock %}

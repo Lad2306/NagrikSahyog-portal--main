@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<main class="page-wrap">
+  <section class="hero-center">
+    <h1 class="hero-role">Funder</h1>
+  </section>
+  <section class="stats-grid">
+    <article class="stat-panel"><div class="stat-label">Problems</div><div class="stat-value" id="stat-problems">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Ideas</div><div class="stat-value" id="stat-ideas">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Funded</div><div class="stat-value" id="stat-funded">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Funds</div><div class="stat-value" id="stat-amount">0</div></article>
+  </section>
+  <div class="grid-2">
+    <div class="chart-box"><canvas id="fund-chart"></canvas></div>
+    <div class="panel"><h2>Map</h2><div id="funder-map" class="map-box"></div></div>
+  </div>
+  <section class="panel">
+    <h2>Problems</h2>
+    <div id="problems"></div>
+  </section>
+  <section class="panel">
+    <h2>History</h2>
+    <div id="history"></div>
+  </section>
+</main>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/funder.js"></script>
+{% endblock %}

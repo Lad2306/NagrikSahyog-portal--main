@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<main class="page-wrap">
+  <section class="hero-center">
+    <p class="eyebrow">University</p>
+    <h1 class="hero-role" id="uni-name"></h1>
+    <div class="btn-row">
+      <a class="btn btn-white" href="/university">Problems</a>
+    </div>
+  </section>
+  <section class="stats-grid">
+    <article class="stat-panel"><div class="stat-label">Waiting</div><div class="stat-value" id="stat-waiting">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Funded</div><div class="stat-value" id="stat-funded">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Building</div><div class="stat-value" id="stat-building">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Done</div><div class="stat-value" id="stat-done">0</div></article>
+  </section>
+  <div class="grid-2">
+    <section class="panel status-col">
+      <h2>Waiting</h2>
+      <div id="awaiting"></div>
+    </section>
+    <section class="panel status-col">
+      <h2>Funded</h2>
+      <div id="funded"></div>
+    </section>
+    <section class="panel status-col">
+      <h2>Building</h2>
+      <div id="building"></div>
+    </section>
+    <section class="panel status-col">
+      <h2>Done</h2>
+      <div id="done"></div>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>Rejected</h2>
+    <div id="rejected"></div>
+  </section>
+</main>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/university-status.js"></script>
+{% endblock %}

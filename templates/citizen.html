@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}NagrikSahyog{% endblock %}
+{% block content %}
+<main class="page-wrap">
+  <section class="hero-center">
+    <h1 class="hero-role">Citizen</h1>
+    <div class="btn-row">
+      <button class="start-btn" id="report-btn" type="button">Report Issue</button>
+      <a class="btn btn-gold" href="/citizen/tracker">Tracker</a>
+    </div>
+  </section>
+  <section class="stats-grid">
+    <article class="stat-panel"><div class="stat-label">Reports</div><div class="stat-value" id="stat-total">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Open</div><div class="stat-value" id="stat-open">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Funded</div><div class="stat-value" id="stat-funded">0</div></article>
+    <article class="stat-panel"><div class="stat-label">Done</div><div class="stat-value" id="stat-done">0</div></article>
+  </section>
+  <div class="grid-2">
+    <section class="panel">
+      <h2>Status</h2>
+      <ul class="analysis-list" id="status-list"></ul>
+    </section>
+    <section class="panel">
+      <h2>Map</h2>
+      <div id="citizen-map" class="map-box"></div>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>Reports</h2>
+    <div id="history"></div>
+  </section>
+</main>
+<div class="mobile-cta md:hidden">
+  <button class="btn btn-saffron" style="flex:1" id="report-btn-m" type="button">Report Issue</button>
+  <a class="btn btn-gold" style="flex:1" href="/citizen/tracker">Tracker</a>
+</div>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="/static/js/citizen.js"></script>
+{% endblock %}
